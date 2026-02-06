@@ -5,7 +5,7 @@
     "climate": "Humid",
     "isDangerous": true,
     "dominantTerrain": "Swamp",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/habitats/verdronken-moeras.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/habitats/verdronken_moeras.png",
     "description": "A rotting wetland filled with stagnant water, poisonous gases and ancient demonic whispers."
   },
   {
@@ -14,7 +14,7 @@
     "climate": "Cold",
     "isDangerous": true,
     "dominantTerrain": "Mountains",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/habitats/ashen-mountains.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/habitats/ashen_mountains.png",
     "description": "Volcanic peaks layered with ash and snow, shaped by eruptions and violent storms."
   },
   {
@@ -23,7 +23,7 @@
     "climate": "Temperate",
     "isDangerous": false,
     "dominantTerrain": "Forest",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/habitats/elderwood-forest.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/habitats/elderwood_forest.png",
     "description": "An ancient forest where towering trees and primal spirits dominate the land."
   },
   {
@@ -32,7 +32,7 @@
     "climate": "Stormy",
     "isDangerous": true,
     "dominantTerrain": "Coast",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/habitats/sunken-coast.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/habitats/sunken_coast.jpg",
     "description": "A violent coastline littered with shipwrecks and haunted by endless storms."
   },
   {
@@ -41,7 +41,7 @@
     "climate": "Arid",
     "isDangerous": true,
     "dominantTerrain": "Desert",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/habitats/obsidian-desert.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/habitats/obsidian_desert.png",
     "description": "A blackened desert of glass-like sand formed by ancient magical devastation."
   },
   {
@@ -50,7 +50,7 @@
     "climate": "Frozen",
     "isDangerous": true,
     "dominantTerrain": "Tundra",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/habitats/frostveil-tundra.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/habitats/frostveil_tundra.png",
     "description": "An endless frozen wasteland where blizzards hide massive predators beneath the ice."
   },
   {
@@ -59,7 +59,7 @@
     "climate": "Underground",
     "isDangerous": true,
     "dominantTerrain": "Caves",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/habitats/crystal-caverns.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/habitats/Crystal_Caverns.png",
     "description": "Subterranean caves filled with luminous crystals that distort sound and magic."
   },
   {
@@ -68,7 +68,7 @@
     "climate": "Dry",
     "isDangerous": false,
     "dominantTerrain": "Plains",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/habitats/golden-plains.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/habitats/golden_plains.png",
     "description": "Vast open grasslands where nomadic tribes and massive herds roam freely."
   },
   {
@@ -77,7 +77,7 @@
     "climate": "Unstable",
     "isDangerous": true,
     "dominantTerrain": "Ruins",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/habitats/twilight-ruins.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/habitats/twilight_ruins.png",
     "description": "Crumbling ruins of a lost civilization, warped by unstable ancient magic."
   },
   {
@@ -86,7 +86,7 @@
     "climate": "Abyssal",
     "isDangerous": true,
     "dominantTerrain": "Deep Sea",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/habitats/blackwater-depths.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/habitats/blackwater_depths.png",
     "description": "A lightless ocean abyss where colossal creatures lurk beyond mortal reach."
   }
 ]

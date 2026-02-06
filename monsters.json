@@ -6,7 +6,7 @@
     "age": 87,
     "isActive": true,
     "birthDate": "1937-04-12",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/bog-devourer.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/monsters/Bog_Devourer.png",
     "threatLevel": "High",
     "abilities": ["Grapple", "Drowning Pull", "Regeneration"],
     "habitat": {
@@ -21,7 +21,7 @@
     "age": 34,
     "isActive": true,
     "birthDate": "1990-09-01",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/ashscale-drake.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/monsters/ashscale_drake.png",
     "threatLevel": "Extreme",
     "abilities": ["Ash Breath", "Wing Buffet", "Fire Resistance"],
     "habitat": {
@@ -36,7 +36,7 @@
     "age": 112,
     "isActive": true,
     "birthDate": "1912-06-18",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/elderwood-stalker.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/monsters/Elderwood_Stalker.png",
     "threatLevel": "Medium",
     "abilities": ["Camouflage", "Ambush", "Poison Claws"],
     "habitat": {
@@ -51,7 +51,7 @@
     "age": 64,
     "isActive": false,
     "birthDate": "1960-12-01",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/saltworn-revenant.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/monsters/Saltworn_Revenant.png",
     "threatLevel": "Medium",
     "abilities": ["Life Drain", "Ethereal Step", "Curse of Drowning"],
     "habitat": {
@@ -66,7 +66,7 @@
     "age": 21,
     "isActive": true,
     "birthDate": "2003-06-09",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/glassfang-scorpion.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/monsters/Glassfang_Scorpion.png",
     "threatLevel": "High",
     "abilities": ["Venom Sting", "Burrow", "Armor Shatter"],
     "habitat": {
@@ -81,7 +81,7 @@
     "age": 143,
     "isActive": true,
     "birthDate": "1881-01-14",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/frostmaw-behemoth.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/monsters/Frostmaw_Behemoth.png",
     "threatLevel": "Extreme",
     "abilities": ["Freezing Roar", "Ice Armor", "Crushing Bite"],
     "habitat": {
@@ -96,7 +96,7 @@
     "age": 58,
     "isActive": true,
     "birthDate": "1966-03-02",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/crystal-mindlurker.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/monsters/Crystal_Mindlurker.png",
     "threatLevel": "High",
     "abilities": ["Psychic Pulse", "Mind Control", "Crystal Regrowth"],
     "habitat": {
@@ -111,7 +111,7 @@
     "age": 312,
     "isActive": true,
     "birthDate": "1712-09-27",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/plains-titan.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/monsters/Plains_Titan.png",
     "threatLevel": "High",
     "abilities": ["Earth Slam", "Thunderous Step", "Unyielding"],
     "habitat": {
@@ -126,7 +126,7 @@
     "age": 401,
     "isActive": false,
     "birthDate": "1623-11-02",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/chronoshade-warden.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/monsters/Chronoshade_Warden.png",
     "threatLevel": "Extreme",
     "abilities": ["Time Distortion", "Phase Shift", "Temporal Curse"],
     "habitat": {
@@ -141,7 +141,7 @@
     "age": 1200,
     "isActive": true,
     "birthDate": "0824-05-11",
-    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/abyssal-leviathan.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/droezel1/data_sets_monsters_and_habitats/refs/heads/main/images/monsters/Abyssal_Leviathan.png",
     "threatLevel": "Cataclysmic",
     "abilities": ["Crushing Depths", "Tidal Annihilation", "Void Presence"],
     "habitat": {
