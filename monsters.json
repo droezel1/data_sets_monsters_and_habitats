@@ -1,0 +1,152 @@
+[
+  {
+    "id": "MON-001",
+    "name": "Bog Devourer",
+    "description": "A bloated swamp creature that drags prey beneath the water to slowly drown them.",
+    "age": 87,
+    "isActive": true,
+    "birthDate": "1937-04-12",
+    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/bog-devourer.jpg",
+    "threatLevel": "High",
+    "abilities": ["Grapple", "Drowning Pull", "Regeneration"],
+    "habitat": {
+      "id": "HAB-001",
+      "name": "Verdronken Moeras"
+    }
+  },
+  {
+    "id": "MON-002",
+    "name": "Ashscale Drake",
+    "description": "A volcanic drake that exhales superheated ash instead of fire.",
+    "age": 34,
+    "isActive": true,
+    "birthDate": "1990-09-01",
+    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/ashscale-drake.jpg",
+    "threatLevel": "Extreme",
+    "abilities": ["Ash Breath", "Wing Buffet", "Fire Resistance"],
+    "habitat": {
+      "id": "HAB-002",
+      "name": "Ashen Mountains"
+    }
+  },
+  {
+    "id": "MON-003",
+    "name": "Elderwood Stalker",
+    "description": "A silent predator camouflaged perfectly among ancient trees.",
+    "age": 112,
+    "isActive": true,
+    "birthDate": "1912-06-18",
+    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/elderwood-stalker.jpg",
+    "threatLevel": "Medium",
+    "abilities": ["Camouflage", "Ambush", "Poison Claws"],
+    "habitat": {
+      "id": "HAB-003",
+      "name": "Elderwood Forest"
+    }
+  },
+  {
+    "id": "MON-004",
+    "name": "Saltworn Revenant",
+    "description": "The cursed spirit of a drowned sailor bound to the shore.",
+    "age": 64,
+    "isActive": false,
+    "birthDate": "1960-12-01",
+    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/saltworn-revenant.jpg",
+    "threatLevel": "Medium",
+    "abilities": ["Life Drain", "Ethereal Step", "Curse of Drowning"],
+    "habitat": {
+      "id": "HAB-004",
+      "name": "Sunken Coast"
+    }
+  },
+  {
+    "id": "MON-005",
+    "name": "Glassfang Scorpion",
+    "description": "A massive scorpion with razor-sharp obsidian claws.",
+    "age": 21,
+    "isActive": true,
+    "birthDate": "2003-06-09",
+    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/glassfang-scorpion.jpg",
+    "threatLevel": "High",
+    "abilities": ["Venom Sting", "Burrow", "Armor Shatter"],
+    "habitat": {
+      "id": "HAB-005",
+      "name": "Obsidian Desert"
+    }
+  },
+  {
+    "id": "MON-006",
+    "name": "Frostmaw Behemoth",
+    "description": "A colossal predator whose breath freezes flesh instantly.",
+    "age": 143,
+    "isActive": true,
+    "birthDate": "1881-01-14",
+    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/frostmaw-behemoth.jpg",
+    "threatLevel": "Extreme",
+    "abilities": ["Freezing Roar", "Ice Armor", "Crushing Bite"],
+    "habitat": {
+      "id": "HAB-006",
+      "name": "Frostveil Tundra"
+    }
+  },
+  {
+    "id": "MON-007",
+    "name": "Crystal Mindlurker",
+    "description": "A psionic horror grown from living crystal formations.",
+    "age": 58,
+    "isActive": true,
+    "birthDate": "1966-03-02",
+    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/crystal-mindlurker.jpg",
+    "threatLevel": "High",
+    "abilities": ["Psychic Pulse", "Mind Control", "Crystal Regrowth"],
+    "habitat": {
+      "id": "HAB-007",
+      "name": "Crystal Caverns"
+    }
+  },
+  {
+    "id": "MON-008",
+    "name": "Plains Titan",
+    "description": "A gentle-looking giant that becomes devastatingly violent when threatened.",
+    "age": 312,
+    "isActive": true,
+    "birthDate": "1712-09-27",
+    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/plains-titan.jpg",
+    "threatLevel": "High",
+    "abilities": ["Earth Slam", "Thunderous Step", "Unyielding"],
+    "habitat": {
+      "id": "HAB-008",
+      "name": "Golden Plains"
+    }
+  },
+  {
+    "id": "MON-009",
+    "name": "Chronoshade Warden",
+    "description": "A twisted guardian bound to fractured time within ancient ruins.",
+    "age": 401,
+    "isActive": false,
+    "birthDate": "1623-11-02",
+    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/chronoshade-warden.jpg",
+    "threatLevel": "Extreme",
+    "abilities": ["Time Distortion", "Phase Shift", "Temporal Curse"],
+    "habitat": {
+      "id": "HAB-009",
+      "name": "Twilight Ruins"
+    }
+  },
+  {
+    "id": "MON-010",
+    "name": "Abyssal Leviathan",
+    "description": "An ancient sea god-beast dwelling in the deepest ocean trenches.",
+    "age": 1200,
+    "isActive": true,
+    "birthDate": "0824-05-11",
+    "imageUrl": "https://raw.githubusercontent.com/yourusername/yourrepo/main/images/monsters/abyssal-leviathan.jpg",
+    "threatLevel": "Cataclysmic",
+    "abilities": ["Crushing Depths", "Tidal Annihilation", "Void Presence"],
+    "habitat": {
+      "id": "HAB-010",
+      "name": "Blackwater Depths"
+    }
+  }
+]
